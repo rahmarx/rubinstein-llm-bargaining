@@ -206,9 +206,8 @@ both found by inspecting the data rather than trusting it:
 
    **For the full N=30 run**: budget resets are real but can lag the
    stated "daily" cadence by at least several hours; don't assume a fresh
-   calendar day means a fresh budget; do a cheap live check (see the
-   one-liner in this section's git history, or just run `--pilot` on one
-   cell) before committing to a long run. `run_experiments.py`'s resume
+   calendar day means a fresh budget; do a cheap live check (just run
+   `--pilot` on one cell) before committing to a long run. `run_experiments.py`'s resume
    logic counts raw record counts, not validity, so after any run that hits
    the cap, strip tainted records from `data/phase1_results.json` with
    `analysis.exclude_infra_errors` *before* resuming, or the resume logic
