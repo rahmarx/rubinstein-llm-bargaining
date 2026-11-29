@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.ipynb_checkpoints
+data/*INVALID*
+/build_final_report.py
+/report/final_report_draft.md
